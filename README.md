@@ -371,3 +371,7 @@ Proje ekosistemi, açık ve inovatif Ar-Ge kültürünü küresel ölçekte dest
 *© 2026 EEE-Encyclopedia · All Rights Reserved · Master the Foundations.*
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
